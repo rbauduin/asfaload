@@ -278,6 +278,8 @@ pub fn revoked_signatures_path_for<P: AsRef<Path>>(path_in: P) -> std::io::Resul
 // If revocation happens during the artifact's signature process, we copy the signatures already
 // collected in this path.
 // artifact.<PENDING_SIGNATURES_SUFFIX>.<REVOKED_SUFFIX>
+// REMOVE ME test for build with release-plz
+
 pub fn revoked_pending_signatures_path_for<P: AsRef<Path>>(path_in: P) -> std::io::Result<PathBuf> {
     let pending_sig_path = pending_signatures_path_for(path_in)?;
     file_path_with_suffix(pending_sig_path, REVOKED_SUFFIX)

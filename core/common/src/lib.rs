@@ -265,6 +265,7 @@ pub fn determine_file_type<P: AsRef<Path>>(file_path: P) -> Result<FileType, std
 }
 
 // change for a release trigger
+// // release 2
 // This represents a file signed by our multisig approach.
 // The digest is an Option, to be filled lazily
 // We use a marker type indicating the kind of file it is.
